@@ -9,4 +9,5 @@
 * Afspraken over code reviews
 * Afspraken over Issues
 * Afspraken over Bugs
+* Afspraken over coding guidelines
 * Etc..
