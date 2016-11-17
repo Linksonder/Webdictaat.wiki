@@ -1,1 +1,1 @@
-abc
+![](http://i.msdn.microsoft.com/dynimg/IC57864.gif)
